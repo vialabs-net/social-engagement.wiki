@@ -1,13 +1,13 @@
 # Voice Report
 
-_Updated: lunes, 30 de marzo de 2026, 3:46 p. m. (America/Santiago)_
+_Updated: lunes, 30 de marzo de 2026, 5:44 p. m. (America/Santiago)_
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Published posts (last 30) | 20 |
-| Posts last 7 days | 0 |
+| Published posts (last 30) | 21 |
+| Posts last 7 days | 1 |
 | Avg edit_ratio | 0.59 ██████░░░░ |
 | Avg engagement_score | — (no data yet) |
 
@@ -15,6 +15,7 @@ _Updated: lunes, 30 de marzo de 2026, 3:46 p. m. (America/Santiago)_
 
 | Date | Repo | Platform | Finding | edit_ratio | reactions | engagement |
 |------|------|----------|---------|-----------|-----------|------------|
+| 30-03-26 | social-engagement | linkedin | Commit message signals AI-assisted devel | 0.60 | — | — |
 | 23-03-26 | room-bot | instagram | CI workflow in .github/workflows/weekly- | 0.74 | — | — |
 | 23-03-26 | room-bot | linkedin | CI workflow in .github/workflows/weekly- | 0.40 | — | — |
 | 17-03-26 | room-bot | instagram | structured logging in src/whatsapp/clien | 0.74 | — | — |
