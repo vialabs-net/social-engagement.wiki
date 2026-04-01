@@ -1,14 +1,14 @@
 # Voice Report
 
-_Updated: miércoles, 1 de abril de 2026, 11:52 a. m. (America/Santiago)_
+_Updated: miércoles, 1 de abril de 2026, 1:46 p. m. (America/Santiago)_
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
-| Published posts (last 30) | 21 |
+| Published posts (last 30) | 22 |
 | Posts last 7 days | 1 |
-| Avg edit_ratio | 0.59 ██████░░░░ |
+| Avg edit_ratio | 0.58 ██████░░░░ |
 | Avg engagement_score | — (no data yet) |
 
 ## Recent Posts
@@ -25,13 +25,14 @@ _Updated: miércoles, 1 de abril de 2026, 11:52 a. m. (America/Santiago)_
 | 11-03-26 | social-engagement | instagram | Added/modified AI prompt files: src/anal | 0.51 | — | — |
 | 11-03-26 | social-engagement | linkedin | Added/modified AI prompt files: src/anal | 0.66 | — | — |
 | 11-03-26 | scrappers | instagram | Detected sequential await in loop in src | 0.41 | — | — |
-| 11-03-26 | social-engagement | instagram | Detected sequential await in loop in src | 0.61 | — | — |
 | 11-03-26 | social-engagement | instagram | Detected sequential await in loop in scr | 0.42 | — | — |
+| 11-03-26 | social-engagement | instagram | Detected sequential await in loop in src | 0.61 | — | — |
 | 11-03-26 | scrappers | linkedin | Detected sequential await in loop in src | 0.40 | — | — |
 | 11-03-26 | social-engagement | linkedin | Detected sequential await in loop in src | 0.46 | — | — |
 | 11-03-26 | scrappers | linkedin | Detected sequential await in loop in src | 0.43 | — | — |
 | 11-03-26 | social-engagement | linkedin | Detected sequential await in loop in scr | 0.41 | — | — |
 | 10-03-26 | scrappers | linkedin | Used TypeScript type guard — type system | 0.40 | — | — |
+| 06-03-26 | social-engagement | linkedin | Detected hexagonal architecture (ports & | 0.40 | — | — |
 | 06-03-26 | social-engagement | linkedin | Implemented Repository pattern — Separat | 0.49 | — | — |
 | 05-03-26 | manual | linkedin | — | 1.00 | — | — |
 | 05-03-26 | manual | linkedin | — | 1.00 | — | — |
