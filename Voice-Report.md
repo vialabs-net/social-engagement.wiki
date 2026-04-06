@@ -1,13 +1,13 @@
 # Voice Report
 
-_Updated: lunes, 6 de abril de 2026, 12:45 p. m. (America/Santiago)_
+_Updated: lunes, 6 de abril de 2026, 2:46 p. m. (America/Santiago)_
 
 ## Summary
 
 | Metric | Value |
 |--------|-------|
 | Published posts (last 30) | 24 |
-| Posts last 7 days | 3 |
+| Posts last 7 days | 2 |
 | Avg edit_ratio | 0.59 ██████░░░░ |
 | Avg engagement_score | — (no data yet) |
 
